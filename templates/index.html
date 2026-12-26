@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>APP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous" defer></script>
+</head>
+<body>
+    <div class="container">
+        <form id="frmSolicitud" method="post">
+            <div class="mb-1">
+                <label for="txtNombreCompleto">Nombre Completo *</label>
+                <input type="text" class="form-control" id="txtNombreCompleto" name="txtNombreCompleto">
+            </div>
+            <div class="mb-1">
+                <label for="txtCorreoElectronico">Correo Electrónico *</label>
+                <input type="email" class="form-control" id="txtCorreoElectronico" name="txtCorreoElectronico">
+            </div>
+            <div class="mb-1">
+                <label for="txtTelefonoContacto">Teléfono de Contacto</label>
+                <input type="number" class="form-control" id="txtTelefonoContacto" name="txtTelefonoContacto">
+            </div>
+            <div class="mb-1">
+                <label for="dpFechaNacimiento">Fecha de Nacimiento</label>
+                <input type="date" class="form-control" id="dpFechaNacimiento" name="dpFechaNacimiento">
+            </div>
+            <div class="mb-1">
+                <label>Modalidad Preferida *</label>
+
+                <div class="form-field">
+                    <input class="radio" name="rbModalidadPreferida" type="radio" id="rbModalidadPreferida1" />
+                    <label for="rbModalidadPreferida1">Presencial (En aula)</label>
+                </div>
+                <div class="form-field">
+                    <input class="radio" name="rbModalidadPreferida" type="radio" id="rbModalidadPreferida2" />
+                    <label for="rbModalidadPreferida2">En línea (Streaming en vivo)</label>
+                </div>
+
+            </div>
+
+            <div class="mb-1">
+                <label for="cboNivelExperiencia">Nivel de Experiencia *</label>
+                <select name="cboNivelExperiencia" id="cboNivelExperiencia" class="form-control">
+                    <option>Principiante (Sin conocimientos previos)</option>
+                    <option>Intermedio</option>
+                    <option>Avanzado</option>
+                </select>
+            </div>
+
+            <div class="mb-1">
+                <label for="">Temas de Interés</label>
+
+                <div class="form-field">
+                    <input type="checkbox" name="chkTemasInteres[]" id="chkTemasInteres1" class="check" value="HTML5" />
+                    <label for="chkTemasInteres1">Estructura de páginas (HTML5)</label>
+                </div>
+                <div class="form-field">
+                    <input type="checkbox" name="chkTemasInteres[]" id="chkTemasInteres2" class="check" value="JavaScript" />
+                    <label for="chkTemasInteres2">Lógica interactiva (JavaScript)</label>
+                </div>
+                <div class="form-field">
+                    <input type="checkbox" name="chkTemasInteres[]" id="chkTemasInteres3" class="check" value="CSS3" />
+                    <label for="chkTemasInteres3">Diseño visual y estilos (CSS3)</label>
+                </div>
+                <div class="form-field">
+                    <input type="checkbox" name="chkTemasInteres[]" id="chkTemasInteres4" class="check" value="Git/GitHub" />
+                    <label for="chkTemasInteres4">Herramientas de desarrollo (Git/GitHub)</label>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</body>
+</html>
